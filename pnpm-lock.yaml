@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@fontsource/dela-gothic-one':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
       fontkit:
         specifier: ^2.0.4
         version: 2.0.4
@@ -27,8 +27,8 @@ importers:
 
 packages:
 
-  '@fontsource/dela-gothic-one@5.3.0':
-    resolution: {integrity: sha512-4A26Qs7TqYFWegJfYHx7KKWy01YybW/e7uhFDM8A8e1neVPm721laLnh0en60wtKihfNdCbJt0VVcEMHC4pHjw==}
+  '@fontsource/dela-gothic-one@5.3.1':
+    resolution: {integrity: sha512-jJ64Gbz6Ta946h746y+zgSHZob1IShyQXSMaggWLtWVtFO2A7sffWSgDrPOID/+fhjO/erLjcxNM+4OW1sfeMQ==}
 
   '@swc/helpers@0.5.23':
     resolution: {integrity: sha512-5lSsMOTXURePglDfvuAQUqkGek9Hg2kksOYay2m0+XR++b2NWYL/4sWyuvVBIs8oKnJaxkdi9whaL/sqN13afw==}
@@ -83,7 +83,7 @@ packages:
 
 snapshots:
 
-  '@fontsource/dela-gothic-one@5.3.0': {}
+  '@fontsource/dela-gothic-one@5.3.1': {}
 
   '@swc/helpers@0.5.23':
     dependencies:
