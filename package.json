@@ -18,7 +18,7 @@
         "@hono/node-server": "^2.1.11",
         "@tanstack/react-query": "^5.108.7",
         "@tanstack/react-router": "^1.171.0",
-        "hono": "^4.13.24",
+        "hono": "^4.13.26",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
         "tailwindcss": "^4.3.5"
@@ -29,7 +29,7 @@
         "@tailwindcss/vite": "^4.3.5",
         "@tanstack/react-router-devtools": "^1.167.5",
         "@tanstack/router-plugin": "^1.170.1",
-        "@types/node": "^25.9.12",
+        "@types/node": "^25.9.13",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.1",
@@ -52,5 +52,5 @@
             "oxfmt"
         ]
     },
-    "packageManager": "pnpm@11.29.0"
+    "packageManager": "pnpm@11.29.1"
 }
